@@ -15,7 +15,7 @@
  * limitations under the License.
  */
 
-package org.lineageos.settingsconfig;
+package org.linkos.settingsconfig;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;
